@@ -52,6 +52,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 
 - Looked up by exact prefab name; a game update that renames the prefab needs a mod update.
 
+## Held description
+
+`DiamondCharm.Description` returns `Domain/UnbreakableText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 Reviewed against `RepoKit/references/runtime-hygiene.md`.

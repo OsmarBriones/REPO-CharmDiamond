@@ -10,6 +10,8 @@ Unbreakable: while the Diamond is in your pocket, valuables you hold in your han
 2. Pick up any other valuable and carry it in your hands: bumps, drops and knocks no longer reduce its value while you hold it.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Diamond and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Unbreakable:** valuables you hold in your hands take no damage while the Diamond is in your pocket. Valuables you only carry in pockets, or that someone else holds, are not protected.
