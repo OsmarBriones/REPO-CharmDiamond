@@ -2,11 +2,8 @@
 
 ## [Unreleased]
 
-### Fixed
-- Runtime hygiene: the wear records are cleared when a level ends, and debug log lines in the hit patch are only built in debug mode.
-
 ### Added
-- Holding the Diamond shows what it does at the bottom of the screen.
-- Unbreakable: while the Diamond is pocketed, valuables you hold in your hands take no damage. Each prevented hit wears the Diamond (8% by default).
-- `WearCooldownSeconds` setting (0 to 10, default 0.5): minimum time between wear charges for one held valuable.
-- `Debug.DebugMode` (off by default): puts the Diamond on the floor at the start of each level and writes detailed logs.
+- Unbreakable: with the Diamond in your pocket, valuables you hold in your hands take no damage. Each prevented hit wears the Diamond down (8% by default), and a worn-out Diamond breaks.
+- Hold the Diamond to read what it does.
+- Settings the host controls for everyone: how much the Diamond wears and the pause between wear charges (`WearCooldownSeconds`).
+- `DebugMode` and `SpawnNow` to place a Diamond in front of you for testing.
