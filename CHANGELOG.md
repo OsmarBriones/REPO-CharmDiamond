@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+- The short description on the mod page now says the power comes from the Diamond in your pocket.
+
 ## [1.0.0] - 2026-12-01
 
 ### Added
