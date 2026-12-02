@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-01
 
 ### Added
 - Unbreakable: with the Diamond in your pocket, valuables you hold in your hands take no damage. Each prevented hit wears the Diamond down (8% by default), and a worn-out Diamond breaks.
