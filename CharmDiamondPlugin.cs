@@ -12,7 +12,7 @@ namespace CharmDiamond
 	{
 		public const string PluginGuid = "com.osmar.CharmDiamond";
 		public const string PluginName = "CharmDiamond";
-		public const string PluginVersion = "1.0.0";
+		public const string PluginVersion = "1.0.1";
 
 		internal static new BepInEx.Logging.ManualLogSource Logger { get; private set; } = null!;
 

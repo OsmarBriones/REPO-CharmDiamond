@@ -1,6 +1,6 @@
 {
     "name":  "CharmDiamond",
-    "version_number":  "1.0.0",
+    "version_number":  "1.0.1",
     "website_url":  "https://github.com/OsmarBriones/REPO-CharmDiamond",
     "description":  "Unbreakable: a Diamond in your pocket keeps the valuables you hold in your hands from taking damage. Needs Pockets and CharmCore. Everyone in the lobby needs it.",
     "dependencies":  [
