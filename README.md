@@ -4,6 +4,10 @@ Unbreakable: while the Diamond is in your pocket, valuables you hold in your han
 
 > **Everyone in the lobby must install this mod, together with Pockets and CharmCore.** The power changes what your own character can do and its state shows on your inventory slot, so friends without the mods would see an empty slot and be unable to use the pocket.
 
+## Preview
+
+![Gameplay Preview](https://raw.githubusercontent.com/OsmarBriones/REPO-CharmDiamond/master/assets/preview.gif)
+
 ## How to Use
 
 1. Find the **Diamond** valuable and store it in a free inventory slot with [Pockets](https://thunderstore.io/c/repo/p/OsmarBriones/Pockets/) (grab it, press the slot key).
